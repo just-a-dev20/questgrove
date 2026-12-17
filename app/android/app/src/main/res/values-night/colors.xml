@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#0D1411</color>
+    <color name="surface">#15201A</color>
+    <color name="ink">#F0F4E9</color>
+    <color name="dim">#9AAEA1</color>
+    <color name="sprout">#B7E261</color>
+    <color name="blossom">#FF9F85</color>
+</resources>

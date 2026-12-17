@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Die Quests von heute, deine Serie und dein Level.</string>
+    <string name="widget_empty">Öffne Questgrove für deine ersten Quests.</string>
+    <string name="done">Erledigt</string>
+    <string name="sample_streak">12 Tage Serie</string>
+    <string name="sample_quest_1">20 Minuten gehen</string>
+    <string name="sample_quest_2">Zehn Seiten lesen</string>
+    <string name="sample_quest_3">Drei gute Dinge aufschreiben</string>
+</resources>

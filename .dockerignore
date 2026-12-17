@@ -1,0 +1,6 @@
+**
+!packages
+!server
+**/.dart_tool
+**/build
+**/data

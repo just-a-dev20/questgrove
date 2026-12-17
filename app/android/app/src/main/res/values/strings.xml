@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Questgrove</string>
+    <string name="widget_description">Today\'s quests, your streak and your level.</string>
+    <string name="widget_empty">Open Questgrove to get your first quests.</string>
+    <string name="done">Done</string>
+    <string name="sample_streak">12 day streak</string>
+    <string name="sample_quest_1">Walk for 20 minutes</string>
+    <string name="sample_quest_2">Read ten pages</string>
+    <string name="sample_quest_3">Write down three good things</string>
+</resources>

@@ -1,0 +1,12 @@
+name: Flutter
+description: Puts the Flutter version of this project on the path
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        git clone --quiet --depth 1 --branch 3.50.3 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+        echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+        "$RUNNER_TEMP/flutter/bin/flutter" --version
+        mkdir -p ~/.gradle/init.d
+        cp "$GITHUB_ACTION_PATH/mirror.init.gradle.kts" ~/.gradle/init.d/

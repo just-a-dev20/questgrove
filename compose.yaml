@@ -1,0 +1,13 @@
+services:
+  questgrove:
+    image: questgrove-server:latest
+    pull_policy: never
+    restart: unless-stopped
+    ports:
+      # Only reachable from this machine. Put a reverse proxy with HTTPS in front.
+      - "127.0.0.1:8080:8080"
+    env_file: .env
+    volumes:
+      - questgrove-data:/data
+volumes:
+  questgrove-data:

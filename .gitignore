@@ -1,0 +1,10 @@
+.dart_tool/
+build/
+.env
+*.jks
+*.keystore
+key.properties
+/server/data/
+.idea/
+*.iml
+.DS_Store

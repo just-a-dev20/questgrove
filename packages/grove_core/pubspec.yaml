@@ -1,0 +1,9 @@
+name: grove_core
+description: Models, catalog and game rules shared by the Questgrove app and server.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: ^3.10.0
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0
